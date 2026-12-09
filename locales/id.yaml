@@ -84,7 +84,7 @@ page:
       Konten tidak dibuat atau dikelola oleh situs ini.
     thisUrl: URL ini
     thisFile: File ini
-    # yourLocalFile: your local file
+    yourLocalFile: file lokal Anda
   songs:
     sheetData: Data Lembar
   about:
@@ -114,14 +114,14 @@ sfc:
   DataInfoBar:
     updateTime: 'Waktu Pembaruan Data: {time}'
     loadFailed: Gagal ketika memuat data.
-  # SheetFilter:
-  #   exactMatch: Exact Match
-  #   useInternalLevel: Use Internal Level
-  #   useRegionOverride: Use Regional Info Override
+  SheetFilter:
+    exactMatch: Cocok persis
+    useInternalLevel: Gunakan level internal
+    useRegionOverride: Gunakan info khusus wilayah
   ModeSelector:
     gridMode: Berkotak
     tableMode: Bergaris
-    # chartMode: Summary View
+    chartMode: Tampilan ringkasan
     filterMode: Mode Filter
     myListMode: MY LIST
     copyFilterLink: Salin filter saat ini sebagai tautan
@@ -142,6 +142,6 @@ sfc:
   SheetComboDialog:
     drawResults: Hasil Undian
     noDuplicate: Tidak Ada Duplikat
-    # changeDrawSize: Change Draw Size
+    changeDrawSize: Ubah jumlah lembar yang diundi
     allowDuplicate: Bolehkan Duplikat
     blindfoldMode: Mode Blindfold
